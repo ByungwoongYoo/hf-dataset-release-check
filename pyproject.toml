@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hf-dataset-release-check"
+version = "0.1.0"
+description = "Check local Hugging Face Parquet releases before uploading them."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
+authors = [{name = "Byungwoong Yoo"}]
+dependencies = ["pyarrow>=14", "PyYAML>=6"]
+
+[project.scripts]
+hf-dataset-release-check = "hf_dataset_release_check.cli:main"
+
+[project.urls]
+Repository = "https://github.com/ByungwoongYoo/hf-dataset-release-check"
+
+[tool.setuptools]
+packages = ["hf_dataset_release_check"]
